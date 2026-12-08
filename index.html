@@ -3,15 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BernAct</title>
+  <title>BernAct | Learning Bernstein Action Score Fields</title>
+  <meta name="description" content="Code, reproduction instructions, evaluation results, and demos for BernAct.">
+  <style>
+    :root {
+      color-scheme: light;
+      color: #182736;
+      background: #f4f6f8;
+      font-family: system-ui, sans-serif;
+      line-height: 1.55;
+    }
+
+    body {
+      margin: 0;
+      padding: clamp(1rem, 6vw, 4rem) 1rem;
+    }
+
+    main {
+      box-sizing: border-box;
+      max-width: 48rem;
+      margin: 0 auto;
+      padding: clamp(1.25rem, 5vw, 3rem);
+      border: 1px solid #dbe2e9;
+      border-radius: 1rem;
+      background: #fff;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 8vw, 3.5rem);
+      letter-spacing: -0.055em;
+      line-height: 1.05;
+    }
+
+    .subtitle {
+      margin: 0.65rem 0 1.25rem;
+      color: #405264;
+      font-size: clamp(1.05rem, 3vw, 1.35rem);
+    }
+
+    a {
+      color: #194e79;
+      text-underline-offset: 0.19em;
+    }
+
+    a:hover {
+      color: #0b3556;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #3975a2;
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    .weights {
+      display: inline-block;
+      padding: 0.45rem 0.75rem;
+      border-radius: 0.4rem;
+      background: #ecf4fa;
+      font-weight: 600;
+    }
+
+    .resources {
+      margin: 1.75rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .resources li {
+      padding: 0.95rem 0;
+      border-top: 1px solid #e1e7ec;
+    }
+
+    .resources li:last-child {
+      padding-bottom: 0;
+    }
+
+    .resource-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.2rem 1rem;
+    }
+
+    .resource-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .resource-detail {
+      margin: 0.2rem 0 0;
+      color: #46586a;
+    }
+  </style>
 </head>
 <body>
-  <h1>BernAct</h1>
-  <p>Learning Bernstein Action Score Fields for Robotic Manipulation</p>
-  <p>
-    <a href="https://github.com/zmdxt0329/BernAct">Code on GitHub</a>
-    ·
-    <a href="https://huggingface.co/zmdxt0329/BernAct">Model on Hugging Face</a>
-  </p>
+  <main>
+    <header>
+      <h1>BernAct</h1>
+      <p class="subtitle">Learning Bernstein Action Score Fields for Robotic Manipulation</p>
+      <a class="weights" href="https://huggingface.co/zmdxt0329/BernAct">Model weights on Hugging Face</a>
+    </header>
+
+    <nav aria-label="Project resources">
+      <ul class="resources">
+        <li>
+          <a class="resource-title" href="https://github.com/zmdxt0329/BernAct">Code Repository</a>
+          <p class="resource-detail">Model implementation, training code, and evaluation tools.</p>
+        </li>
+        <li>
+          <a class="resource-title" href="https://github.com/zmdxt0329/BernAct/blob/main/CODE_REVIEW_GUIDE.md">Code Review Guide</a>
+          <p class="resource-detail">Follow the inference and training entry points through the core implementation.</p>
+        </li>
+        <li>
+          <div class="resource-links">
+            <a class="resource-title" href="https://github.com/zmdxt0329/BernAct?tab=readme-ov-file#full-reproduction">Reproduction</a>
+            <a href="https://github.com/zmdxt0329/BernAct?tab=readme-ov-file#environment-and-installation">Environment setup</a>
+          </div>
+          <p class="resource-detail">Run a quick check, train the model, and reproduce the RLBench evaluation.</p>
+        </li>
+        <li>
+          <div class="resource-links">
+            <a class="resource-title" href="https://github.com/zmdxt0329/BernAct/tree/main/results">Results &amp; Demos</a>
+            <a href="https://github.com/zmdxt0329/BernAct/tree/main/demos">Demo videos</a>
+          </div>
+          <p class="resource-detail">Browse benchmark scores, episode records, and recorded rollouts.</p>
+        </li>
+      </ul>
+    </nav>
+  </main>
 </body>
 </html>
